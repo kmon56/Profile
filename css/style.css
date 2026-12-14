@@ -1,0 +1,877 @@
+
+/* ==============================
+   1. CẤU HÌNH CHUNG
+============================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --primary: #2563eb;
+    --primary-dark: #1746b5;
+    --navy: #101c36;
+    --text: #17233b;
+    --muted: #68758b;
+    --light: #f3f8ff;
+    --border: #e5edf8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 82px;
+}
+
+body {
+    margin: 0;
+    font-family: 'Be Vietnam Pro', sans-serif;
+    color: var(--text);
+    background: #fff;
+}
+
+a {
+    text-decoration: none;
+}
+
+.section-space {
+    padding: 105px 0;
+}
+
+.section-soft {
+    background: var(--light);
+}
+
+
+/* ==============================
+   2. HEADER
+============================== */
+
+.portfolio-nav {
+    background: rgba(255,255,255,.94);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 4px 24px rgba(22,48,90,.06);
+}
+
+.navbar-brand {
+    color: var(--navy);
+    font-size: 1.35rem;
+    letter-spacing: -.5px;
+}
+
+.brand-mark {
+    display: inline-grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    color: white;
+    background: var(--primary);
+    border-radius: 11px;
+    margin-right: 5px;
+}
+
+.brand-dot {
+    color: var(--primary);
+}
+
+.nav-link {
+    color: #45536a;
+    font-weight: 600;
+    margin: 0 7px;
+    transition: color .25s;
+}
+
+.nav-link:hover {
+    color: var(--primary);
+}
+
+
+/* ==============================
+   3. BUTTON
+============================== */
+
+.btn-primary {
+    background: var(--primary);
+    border-color: var(--primary);
+    box-shadow: 0 8px 18px rgba(37,99,235,.17);
+}
+
+.btn-primary:hover {
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.btn-outline-primary:hover {
+    transform: translateY(-2px);
+}
+
+.btn {
+    transition: .25s ease;
+}
+
+
+/* ==============================
+   4. SECTION 1 - HERO
+============================== */
+
+.hero-section {
+    min-height: 700px;
+    display: flex;
+    align-items: center;
+    padding-top: 145px;
+
+    background:
+        radial-gradient(circle at 85% 25%, #e6f1ff 0, transparent 34%),
+        linear-gradient(180deg,#fff,#f9fbff);
+}
+
+.eyebrow {
+    color: var(--primary);
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #22c55e;
+    margin-right: 7px;
+}
+
+.hero-title {
+    color: var(--navy);
+    font-size: clamp(2.6rem,5vw,4.4rem);
+    line-height: 1.16;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.text-gradient {
+    background: linear-gradient(100deg,#2563eb,#60a5fa);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-lead {
+    max-width: 590px;
+    color: var(--muted);
+    font-size: 1.05rem;
+    line-height: 1.9;
+}
+
+
+/* Hình ảnh minh họa */
+
+.hero-visual {
+    min-height: 430px;
+    position: relative;
+    display: grid;
+    place-items: center;
+}
+
+.hero-circle {
+    width: min(360px,75vw);
+    aspect-ratio: 1;
+    border-radius: 50%;
+
+    background: linear-gradient(145deg,#dcecff,#a9ccff);
+
+    box-shadow:
+        inset -15px -18px 35px rgba(37,99,235,.12),
+        0 30px 70px rgba(37,99,235,.14);
+}
+
+.hero-avatar {
+    position: absolute;
+    display: grid;
+    place-items: center;
+
+    width: 245px;
+    height: 300px;
+
+    border-radius: 48% 48% 28px 28px;
+
+    background: linear-gradient(145deg,#fff,#edf4ff);
+
+    color: var(--primary);
+    font-size: 9rem;
+
+    box-shadow: 0 25px 60px rgba(24,59,115,.16);
+}
+
+
+/* Các thẻ nổi */
+
+.floating-tag {
+    position: absolute;
+
+    background: #fff;
+    padding: 13px 18px;
+
+    border-radius: 14px;
+
+    box-shadow: 0 12px 35px rgba(20,50,100,.12);
+
+    font-size: .85rem;
+    font-weight: 700;
+}
+
+.floating-tag i {
+    color: var(--primary);
+    margin-right: 7px;
+}
+
+.tag-one {
+    top: 55px;
+    left: 0;
+}
+
+.tag-two {
+    right: 0;
+    bottom: 55px;
+}
+
+
+/* ==============================
+   5. SOCIAL MEDIA
+============================== */
+
+.social-links {
+    display: flex;
+    gap: 12px;
+}
+
+.social-links a {
+    display: inline-grid;
+    place-items: center;
+
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    color: var(--primary);
+    background: #eaf2ff;
+
+    font-size: 1.15rem;
+
+    transition: .25s;
+}
+
+.social-links a:hover {
+    color: #fff;
+    background: var(--primary);
+    transform: translateY(-4px);
+}
+
+
+/* ==============================
+   6. TIÊU ĐỀ SECTION
+============================== */
+
+.section-heading {
+    max-width: 680px;
+    margin: 0 auto 25px;
+}
+
+.section-heading h2 {
+    font-size: clamp(2rem,4vw,2.8rem);
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin: 12px 0;
+}
+
+.section-heading p,
+.muted {
+    color: var(--muted);
+    line-height: 1.8;
+}
+
+
+/* ==============================
+   7. CARD
+============================== */
+
+.content-card {
+    background: #fff;
+
+    border: 1px solid var(--border);
+    border-radius: 22px;
+
+    padding: 32px;
+
+    box-shadow: 0 12px 38px rgba(25,55,100,.055);
+
+    transition: transform .3s, box-shadow .3s;
+}
+
+.content-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 48px rgba(25,65,130,.12);
+}
+
+.card-icon {
+    display: grid;
+    place-items: center;
+
+    width: 52px;
+    height: 52px;
+
+    background: #eaf2ff;
+    color: var(--primary);
+
+    border-radius: 15px;
+
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+}
+
+
+/* ==============================
+   8. TIMELINE
+============================== */
+
+.timeline-item {
+    position: relative;
+    padding: 0 0 25px 22px;
+    border-left: 2px solid #dbe8fb;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+    border-left-color: transparent;
+}
+
+.timeline-item:before {
+    content: '';
+
+    position: absolute;
+
+    width: 12px;
+    height: 12px;
+
+    border-radius: 50%;
+
+    background: var(--primary);
+
+    left: -7px;
+    top: 4px;
+
+    box-shadow: 0 0 0 5px #eaf2ff;
+}
+
+.timeline-date {
+    display: inline-block;
+
+    color: var(--primary);
+    background: #edf4ff;
+
+    padding: 6px 11px;
+
+    border-radius: 20px;
+
+    font-size: .75rem;
+    font-weight: 700;
+}
+
+.skill-chip {
+    display: inline-block;
+
+    padding: 6px 11px;
+
+    color: #315b9e;
+    background: #edf4ff;
+
+    border-radius: 30px;
+
+    font-size: .75rem;
+    font-weight: 700;
+}
+
+
+/* ==============================
+   9. SKILL BAR
+============================== */
+
+.skill-row {
+    margin-bottom: 23px;
+    font-size: .9rem;
+    font-weight: 700;
+}
+
+.progress {
+    height: 9px;
+    margin-top: 10px;
+
+    border-radius: 20px;
+    background: #eaf0f8;
+
+    overflow: hidden;
+}
+
+.progress-bar {
+    background: linear-gradient(90deg,#2563eb,#69a7ff);
+    border-radius: 20px;
+}
+
+
+/* ==============================
+   10. TOOL CARD
+============================== */
+
+.tool-card {
+    min-height: 105px;
+
+    border: 1px solid var(--border);
+    border-radius: 16px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    font-weight: 700;
+    transition: .25s;
+}
+
+.tool-card i {
+    color: var(--primary);
+    font-size: 1.8rem;
+}
+
+.tool-card:hover {
+    background: #f1f6ff;
+    border-color: #bdd5ff;
+    transform: translateY(-4px);
+}
+
+.bg-light-blue {
+    background: #edf4ff;
+}
+
+
+/* ==============================
+   11. PROJECT CARD
+============================== */
+
+.project-card {
+    background: #fff;
+
+    border: 1px solid var(--border);
+    border-radius: 22px;
+
+    overflow: hidden;
+
+    transition: .3s;
+
+    box-shadow: 0 10px 30px rgba(25,55,100,.05);
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 48px rgba(25,65,130,.12);
+}
+
+.project-preview {
+    height: 205px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    color: #fff;
+    font-weight: 800;
+    letter-spacing: 3px;
+    font-size: .9rem;
+}
+
+.project-preview i {
+    font-size: 3.7rem;
+}
+
+.preview-one {
+    background: linear-gradient(135deg,#1746b5,#60a5fa);
+}
+
+.preview-two {
+    background: linear-gradient(135deg,#0f766e,#5eead4);
+}
+
+.preview-three {
+    background: linear-gradient(135deg,#6d28d9,#c4b5fd);
+}
+
+.project-type {
+    color: var(--primary);
+
+    font-size: .75rem;
+    font-weight: 800;
+
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.project-link {
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.project-link:hover {
+    gap: 13px;
+}
+
+
+/* ==============================
+   12. CONTACT
+============================== */
+
+.contact-panel {
+    padding: 35px;
+
+    border-radius: 22px;
+
+    background: linear-gradient(145deg,#142b55,#2563eb);
+
+    box-shadow: 0 20px 45px rgba(37,99,235,.2);
+}
+
+.contact-info {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+
+    margin: 25px 0;
+
+    color: #fff;
+}
+
+.contact-info > i {
+    display: grid;
+    place-items: center;
+
+    width: 45px;
+    height: 45px;
+    flex: 0 0 45px;
+
+    border-radius: 13px;
+
+    background: rgba(255,255,255,.14);
+
+    font-size: 1.2rem;
+}
+
+.contact-info div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.contact-info span {
+    color: rgba(255,255,255,.7);
+    font-size: .9rem;
+}
+
+.social-light a {
+    color: #fff;
+    background: rgba(255,255,255,.15);
+}
+
+.social-light a:hover {
+    color: var(--primary);
+    background: #fff;
+}
+
+.form-label {
+    font-weight: 700;
+    font-size: .9rem;
+}
+
+.form-control {
+    padding: 12px 14px;
+    border-color: #dfe8f4;
+    border-radius: 11px;
+}
+
+.form-control:focus {
+    border-color: #7eabff;
+    box-shadow: 0 0 0 .2rem rgba(37,99,235,.1);
+}
+
+
+/* ==============================
+   13. FOOTER
+============================== */
+
+.site-footer {
+    padding: 55px 0 25px;
+
+    color: #fff;
+    background: #101c36;
+}
+
+.footer-brand {
+    color: #fff;
+    font-size: 1.4rem;
+    font-weight: 800;
+}
+
+.footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 14px 20px;
+
+    justify-content: center;
+}
+
+.footer-nav a {
+    color: #c5d0e3;
+    font-size: .88rem;
+}
+
+.footer-nav a:hover {
+    color: #fff;
+}
+
+.footer-line {
+    border-color: rgba(255,255,255,.15);
+    margin: 35px 0 20px;
+}
+
+
+/* ==============================
+   14. BACK TO TOP
+============================== */
+
+#backToTop {
+    position: fixed;
+
+    right: 22px;
+    bottom: 22px;
+
+    z-index: 1000;
+
+    width: 45px;
+    height: 45px;
+
+    border: 0;
+    border-radius: 50%;
+
+    color: #fff;
+    background: var(--primary);
+
+    box-shadow: 0 8px 25px rgba(37,99,235,.3);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transition: .25s;
+}
+
+#backToTop.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* ==============================
+   15. HIỆU ỨNG CUỘN TRANG
+============================== */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(24px);
+
+    transition:
+        opacity .65s ease,
+        transform .65s ease;
+}
+
+.reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* ==============================
+   16. RESPONSIVE
+============================== */
+
+@media (max-width: 991px) {
+
+    .navbar-collapse {
+        padding: 15px 0;
+    }
+
+    .hero-section {
+        padding-top: 125px;
+    }
+
+    .hero-visual {
+        min-height: 370px;
+    }
+
+}
+
+@media (max-width: 575px) {
+
+    .section-space {
+        padding: 75px 0;
+    }
+
+    .hero-title {
+        letter-spacing: -1px;
+    }
+
+    .content-card {
+        padding: 23px;
+    }
+
+    .hero-visual {
+        min-height: 320px;
+    }
+
+    .hero-avatar {
+        width: 190px;
+        height: 240px;
+        font-size: 7rem;
+    }
+
+    .floating-tag {
+        font-size: .7rem;
+        padding: 10px 12px;
+    }
+
+    .tag-one {
+        top: 25px;
+    }
+
+    .tag-two {
+        bottom: 25px;
+    }
+
+    .contact-panel {
+        padding: 25px;
+    }
+
+    .footer-nav {
+        justify-content: flex-start;
+    }
+
+}
+/* ===== KINH NGHIỆM VÀ HỌC VẤN DẠNG BẬC THANG ===== */
+
+.experience-section {
+    background: #f4f8ff;
+    overflow: hidden;
+}
+
+.staircase {
+    max-width: 850px;
+    margin: auto;
+    position: relative;
+}
+
+/* Đường nối bậc thang */
+.stair-item {
+    width: 75%;
+    margin-bottom: 35px;
+    position: relative;
+}
+
+/* Tạo độ lệch bậc thang */
+.stair-item:nth-child(1) {
+    margin-left: 0;
+}
+
+.stair-item:nth-child(2) {
+    margin-left: 25%;
+}
+
+.stair-item:nth-child(3) {
+    margin-left: 0;
+}
+
+.stair-card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    border-left: 5px solid #0d6efd;
+    box-shadow: 0 5px 20px rgba(0, 50, 120, 0.08);
+    transition: 0.4s ease;
+    position: relative;
+}
+
+.stair-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(13, 110, 253, 0.18);
+}
+
+.stair-card h4 {
+    color: #0d6efd;
+    margin-bottom: 18px;
+}
+
+.stair-card h5 {
+    color: #172b4d;
+    font-weight: 700;
+}
+
+.stair-number {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 30px;
+    font-weight: bold;
+    color: #dceaff;
+}
+
+/* Hiệu ứng xuất hiện khi cuộn */
+.reveal-left,
+.reveal-right {
+    opacity: 0;
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal-left {
+    transform: translateX(-80px);
+}
+
+.reveal-right {
+    transform: translateX(80px);
+}
+
+.reveal-left.show,
+.reveal-right.show {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* Responsive điện thoại */
+@media (max-width: 768px) {
+    .stair-item {
+        width: 100%;
+        margin-left: 0 !important;
+    }
+
+    .stair-card {
+        padding: 22px;
+    }
+}
